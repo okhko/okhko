@@ -16,9 +16,7 @@
 
 ## About
 
-I'm a civil engineer with 15+ years of work on real facilities: mobile telecom networks, offshore and onshore oil and gas, water and wastewater treatment, construction and BIM. Since 2018 I've been in Tartu, where my work moved towards data: platforms, automation and predictive models for industrial processes.
-
-In 2026 I founded **OKADAR OÜ** to bring the two sides together. Engineering gives me an accurate picture of how physical objects are built; data science and 3D let me turn them into digital twins that anyone can open on a phone or a laptop.
+Civil engineer. I started in design of telecom, oil and gas and water treatment facilities, and today I work mostly with data and 3D: I build digital twins of real objects and the data systems around industrial processes.
 
 **Focus areas**
 - Digital twins of products, equipment, buildings and spaces
@@ -32,7 +30,7 @@ In 2026 I founded **OKADAR OÜ** to bring the two sides together. Engineering gi
 
 [**okadar.ee**](https://okadar.ee) · OKADAR OÜ · Tartu County, Estonia · founded August 2026 · Founder &amp; CEO
 
-OKADAR makes digital twins of physical objects, from single products and equipment to whole buildings and spaces, and delivers them in the browser.
+My company. We turn a physical object into a 3D model that works in any browser: on a product page, in a sales meeting or in AR in the customer's own room.
 
 | What the client gets | How it works |
 |---|---|
@@ -40,36 +38,26 @@ OKADAR makes digital twins of physical objects, from single products and equipme
 | **WebAR without an app.** The object opens in AR from a link or QR code and is placed at real scale in the customer's own space. | Runs in a standard mobile browser, nothing to install. |
 | **Remote inspection.** Equipment, a building or a room can be explored in detail from any device. | One model serves the website, sales and training materials. |
 
-My role: product direction, technology and client projects.
-
 ---
 
-## Miridon · Industrial Equipment Engineer
+## What I can help with
 
-*August 2018 – present · Tartu*
+**Digital twins and AR**
+- From CAD or a real object to a web-ready 3D model: modelling in Blender, scanning with LiDAR, Gaussian splatting
+- Product configurators and AR viewing for websites and sales
+- Visualising industrial equipment and plants for presentations and training
 
-My focus is data and IT: I build the systems that collect, process and use the company's data.
+**Data and automation**
+- Data pipelines and automation in Python and SQL, from prototype to production
+- Forecasting and optimisation models for industrial processes, especially water treatment
+- Odoo (ERP, CRM, manufacturing) and n8n workflows
+- Dashboards and reports on process and business metrics
 
-- **Platforms.** Internal systems that bring company data into one place and support daily work, including Odoo (ERP, CRM, manufacturing).
-- **Automation.** Data flows and routine processes in Python and SQL, from first prototype to production. Workflow automation with n8n.
-- **Models.** Data and prediction models, including water-resource optimisation for industrial, municipal and residential use.
-- **Reporting.** Dashboards and reports in Python, SQL, Excel and Odoo that make key metrics visible and easy to track.
+**Engineering**
+- Design background in industrial and civil construction, oil and gas, water and wastewater treatment
+- Reading and working with CAD and BIM data from real projects
 
----
-
-## Earlier experience
-
-| Years | Company | Role and work |
-|---|---|---|
-| 2015 – 2018 | Capital Construction Department, Ukraine | Engineer → Lead Engineer of technical supervision → Lead Engineer → Deputy Head of technical department. Water and wastewater treatment: design to technical standards, construction and commissioning supervision, budget documentation, coordination of research and construction work. |
-| 2012 – 2015 | CNGS Group, Ukraine | Design Engineer. Design and documentation for construction and modernisation of offshore and onshore oil and gas facilities, including deepwater platforms. |
-| 2011 – 2012 | National Academy of Environmental and Resort Construction | Laboratory assistant, Department of Reinforced Concrete Structures. Lab tests of reinforced concrete structures and processing of experimental data. |
-| 2008 – 2011 | Elar-Telekom, Ukraine | Design Engineer (while studying). Design of mobile base stations. |
-
-## Education
-
-- **Civil Engineer, Industrial and Civil Construction**, National Academy of Environmental and Resort Construction, 2006 – 2011
-- **Data Science Advanced**, Yandex Practicum, 2021 – 2024 · projects in [okhko/ds](https://github.com/okhko/ds)
+Full work history is on [LinkedIn](https://www.linkedin.com/in/okhrymenko/).
 
 ---
 
@@ -101,6 +89,7 @@ My focus is data and IT: I build the systems that collect, process and use the c
 | | |
 |---|---|
 | 🌐 Company | [okadar.ee](https://okadar.ee) |
+| 🧪 Data science projects | [okhko/ds](https://github.com/okhko/ds) |
 | 💼 LinkedIn | [in/okhrymenko](https://www.linkedin.com/in/okhrymenko/) |
 | 📈 Kaggle | [ievgeniiokhrymenko](https://www.kaggle.com/ievgeniiokhrymenko) |
 | 🎥 YouTube | [@okhrymenko](https://www.youtube.com/@okhrymenko) |
