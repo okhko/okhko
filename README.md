@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Civil engineer · Data science · Digital twins &amp; AR</b><br/>
-  <sub>Founder &amp; CEO of <a href="https://okadar.ee">OKADAR</a> · Industrial Equipment Engineer at Miridon · Tartu, Estonia 🇪🇪</sub>
+  <sub>Founder &amp; CEO of <a href="https://okadar.ee">OKADAR</a> · Tartu, Estonia 🇪🇪</sub>
 </p>
 
 <p align="center">
