@@ -16,48 +16,27 @@
 
 ## About
 
-Civil engineer. I started in design of telecom, oil and gas and water treatment facilities, and today I work mostly with data and 3D: I build digital twins of real objects and the data systems around industrial processes.
-
-**Focus areas**
-- Digital twins of products, equipment, buildings and spaces
-- WebAR and interactive 3D configurators
-- Process data: collection, automation, forecasting, optimisation
-- Water treatment and water-resource management
+Civil engineer working at the meeting point of engineering, data and 3D. My background is design of industrial facilities; today most of my work is digital twins of real objects and data systems for industrial processes.
 
 ---
 
 ## OKADAR
 
-[**okadar.ee**](https://okadar.ee) · OKADAR OÜ · Tartu County, Estonia · Founder &amp; CEO
+[**okadar.ee**](https://okadar.ee) · Founder &amp; CEO
 
-My company. We turn a physical object into a 3D model that works in any browser: on a product page, in a sales meeting or in AR in the customer's own room.
+My company. OKADAR turns physical objects, from products and equipment to buildings and spaces, into digital twins that open in any browser and in AR.
 
-| What the client gets | How it works |
-|---|---|
-| **Interactive 3D configurator.** The customer rotates the product, changes options and sees the result immediately. | The model is built from CAD data or captured from the real object with LiDAR and Gaussian splatting, then optimised for the web. |
-| **WebAR without an app.** The object opens in AR from a link or QR code and is placed at real scale in the customer's own space. | Runs in a standard mobile browser, nothing to install. |
-| **Remote inspection.** Equipment, a building or a room can be explored in detail from any device. | One model serves the website, sales and training materials. |
+- 🧊 interactive 3D and product configurators
+- 📱 WebAR without installing an app
+- 🌍 remote viewing of objects on any device
 
 ---
 
-## What I can help with
+## What I do
 
-**Digital twins and AR**
-- From CAD or a real object to a web-ready 3D model: modelling in Blender, scanning with LiDAR, Gaussian splatting
-- Product configurators and AR viewing for websites and sales
-- Visualising industrial equipment and plants for presentations and training
-
-**Data and automation**
-- Data pipelines and automation in Python and SQL, from prototype to production
-- Forecasting and optimisation models for industrial processes, especially water treatment
-- Odoo (ERP, CRM, manufacturing) and n8n workflows
-- Dashboards and reports on process and business metrics
-
-**Engineering**
-- Design background in industrial and civil construction, oil and gas, water and wastewater treatment
-- Reading and working with CAD and BIM data from real projects
-
-Full work history is on [LinkedIn](https://www.linkedin.com/in/okhrymenko/).
+- **Digital twins and AR.** 3D modelling and scanning of real objects, web-ready models, AR for sales, presentations and training.
+- **Data and automation.** Data pipelines, forecasting and optimisation models, business process automation, dashboards.
+- **Engineering.** Industrial and civil construction, water treatment, work with CAD and BIM.
 
 ---
 
