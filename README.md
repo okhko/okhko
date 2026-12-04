@@ -28,7 +28,7 @@ Civil engineer. I started in design of telecom, oil and gas and water treatment 
 
 ## OKADAR
 
-[**okadar.ee**](https://okadar.ee) · OKADAR OÜ · Tartu County, Estonia · founded August 2026 · Founder &amp; CEO
+[**okadar.ee**](https://okadar.ee) · OKADAR OÜ · Tartu County, Estonia · Founder &amp; CEO
 
 My company. We turn a physical object into a 3D model that works in any browser: on a product page, in a sales meeting or in AR in the customer's own room.
 
